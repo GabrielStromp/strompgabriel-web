@@ -88,7 +88,6 @@ document.addEventListener("DOMContentLoaded", () => {
         contentEl.innerHTML = `<img src="${slide.lanovky}" alt="${slide.title}">`;
         if (captionEl) captionEl.textContent = slide.title;
         if (counterEl) counterEl.textContent = `${currentIndex + 1} / ${mcSlides.length}`;
-
         const videoEl = document.getElementById("mcPresVideo");
         if (videoEl) {
             if (slide.youtube) {
