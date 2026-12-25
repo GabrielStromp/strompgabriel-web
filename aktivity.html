@@ -392,6 +392,25 @@
                             <a class="card-link" href="#">Viac info ↗</a>
                         </div>
                     </div>
+
+                    <!-- Monitoring výcvikov NOSKA 2027 -->
+                    <div class="card">
+                        <div class="card-img">
+                            <span>NOSKA 2027</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-tag">Monitoring NOS</p>
+                            <h3>Termíny výcvikov NOSKA 2027</h3>
+                            <p>
+                                Automatické sledovanie zmien na oficiálnej stránke NOSKA.sk s upozornením.
+                            </p>
+                            <p id="noskaStatusText" style="font-size: 0.88rem; margin-top: 8px; padding: 8px 10px; background: rgba(27, 67, 50, 0.06); border-radius: 8px; border-left: 3px solid var(--gold);">
+                                Načítavam stav kontroly...
+                            </p>
+                            <a class="card-link" href="https://www.noska.sk/terminy-vycvikov-na-rok-2027-budu-zverejnene-v-januari-2027/" target="_blank" rel="noopener">Otvoriť NOSKA.sk ↗</a>
+                        </div>
+                    </div>
+
                     <!--  Lanové dráhy a bezpečnosť -->
                     <div class="card">
                         <div class="card-img">
@@ -412,112 +431,129 @@
                 </div>
             </div>
         </section>
-
-        <footer class="site-footer">
-            <div class="wrap">
-                <div>
-                    <h3>Gabriel Stromp</h3>
-                    <p style="color:rgba(202,210,197,0.75); font-size:0.9rem;">strompgabriel.sk</p>
-                </div>
-                <div>
-                    <h3>Stránky</h3>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Domov</a></li>
-                        <li><a href="aktivity.html">Aktivity</a></li>
-                        <li><a href="zivot.html">Môj život</a></li>
-                        <li><a href="skola.html">Škola</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Kontakt</h3>
-                    <ul class="footer-links">
-                        <li><a href="#" id="openContactModal">info@strompgabriel.sk</a></li>
-                    </ul>
-                </div>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <div>
+                <h3>Gabriel Stromp</h3>
+                <p style="color:rgba(202,210,197,0.75); font-size:0.9rem;">strompgabriel.sk</p>
             </div>
-            <p class="footer-bottom">© <span id="year"></span> Gabriel Stromp. Všetky práva vyhradené.</p>
-        </footer>
-
-        <script src="js/main.js"></script>
-        <!-- MODÁLNE OKNO PRE KONTAKT -->
-        <div id="contactModal" class="modal-overlay" aria-hidden="true">
-            <div class="modal-box" role="dialog" aria-labelledby="modalTitle">
-                <h3 id="modalTitle">Napíšte mi správu</h3>
-                <p class="modal-subtitle">Odkazová schránka — odpoveď vám pošlem na váš e-mail.</p>
-
-                <form action="https://api.web3forms.com/submit" method="POST" class="modal-form">
-                    <!-- Váš kľúč z Web3Forms  ,  4b1dcbdf-44ea-448e-bc24-60aca16b67b5 -->
-                    <input type="hidden" name="access_key" value="4b1dcbdf-44ea-448e-bc24-60aca16b67b5">
-                    <input type="checkbox" name="botcheck" style="display: none;">
-
-                    <div class="form-group">
-                        <label for="senderEmail">Váš e-mail</label>
-                        <input type="email" id="senderEmail" name="email" required placeholder="vas@email.sk">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="msgSubject">Predmet</label>
-                        <input type="text" id="msgSubject" name="subject" required placeholder="O čom mi píšete?">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="msgText">Vaša správa</label>
-                        <textarea id="msgText" name="message" rows="4" required placeholder="Text vašej správy..."></textarea>
-                    </div>
-
-                    <div class="modal-actions">
-                        <button type="button" id="cancelContactModal" class="btn-cancel">Cancel</button>
-                        <button type="submit" class="btn-submit">Odoslať správu</button>
-                    </div>
-                </form>
+            <div>
+                <h3>Stránky</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Domov</a></li>
+                    <li><a href="aktivity.html">Aktivity</a></li>
+                    <li><a href="zivot.html">Môj život</a></li>
+                    <li><a href="skola.html">Škola</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Kontakt</h3>
+                <ul class="footer-links">
+                    <li><a href="#" id="openContactModal">info@strompgabriel.sk</a></li>
+                </ul>
             </div>
         </div>
+        <p class="footer-bottom">© <span id="year"></span> Gabriel Stromp. Všetky práva vyhradené.</p>
+    </footer>
 
-        <!-- Modálne okno pre interaktívnu prezentáciu Sunkid / Bluecime AI -->
-        <div class="pres-modal" id="presentationModal" aria-hidden="true">
-            <div class="pres-container">
-                <button class="pres-close" id="closePresModal" aria-label="Zavrieť prezentáciu">&times;</button>
-                <button class="pres-nav pres-prev" id="prevSlide" aria-label="Predchádzajúci slajd">&#10094;</button>
+    <script src="js/main.js"></script>
+    <!-- MODÁLNE OKNO PRE KONTAKT -->
+    <div id="contactModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-labelledby="modalTitle">
+            <h3 id="modalTitle">Napíšte mi správu</h3>
+            <p class="modal-subtitle">Odkazová schránka — odpoveď vám pošlem na váš e-mail.</p>
 
-                <div class="pres-stage">
-                    <!-- Kontajner pre dynamický obsah (obrázok alebo mriežka videí) -->
-                    <div class="pres-content" id="presContent"></div>
+            <form action="https://api.web3forms.com/submit" method="POST" class="modal-form">
+                <!-- Váš kľúč z Web3Forms  ,  4b1dcbdf-44ea-448e-bc24-60aca16b67b5 -->
+                <input type="hidden" name="access_key" value="4b1dcbdf-44ea-448e-bc24-60aca16b67b5">
+                <input type="checkbox" name="botcheck" style="display: none;">
 
-                    <!-- Spodná lišta s počítadlom a názvom -->
-                    <div class="pres-footer">
-                        <span id="presCaption">Sunkid / Bluecime AI – Bezpečnosť lanových dráh</span>
-                        <span class="pres-counter" id="presCounter">1 / 33</span>
-                    </div>
+                <div class="form-group">
+                    <label for="senderEmail">Váš e-mail</label>
+                    <input type="email" id="senderEmail" name="email" required placeholder="vas@email.sk">
                 </div>
 
-                <button class="pres-nav pres-next" id="nextSlide" aria-label="Ďalší slajd">&#10095;</button>
-            </div>
-        </div>
-
-        <!-- Modálne okno pre interaktívnu prezentáciu Sunkid Mountain Coaster 2.0 -->
-        <div class="pres-modal" id="mcPresentationModal" aria-hidden="true">
-            <div class="pres-container">
-                <button class="pres-close" id="closeMcPresModal" aria-label="Zavrieť prezentáciu">&times;</button>
-                <button class="pres-nav pres-prev" id="prevMcSlide" aria-label="Predchádzajúci slajd">&#10094;</button>
-
-                <div class="pres-stage">
-                    <!-- Kontajner pre dynamický obsah (obrázok alebo video) -->
-                    <div class="pres-content" id="mcPresContent"></div>
-
-                    <!-- Spodná lišta s počítadlom a názvom -->
-                    <div class="pres-footer">
-                        <span id="mcPresCaption">Sunkid Mountain Coaster 2.0 – Celoročná horská bobová dráha</span>
-                        <div id="mcPresVideo" style="margin-top: 8px;"></div>
-                        <span class="pres-counter" id="mcPresCounter">1 / 58</span>
-                    </div>
+                <div class="form-group">
+                    <label for="msgSubject">Predmet</label>
+                    <input type="text" id="msgSubject" name="subject" required placeholder="O čom mi píšete?">
                 </div>
 
-                <button class="pres-nav pres-next" id="nextMcSlide" aria-label="Ďalší slajd">&#10095;</button>
-            </div>
-        </div>
+                <div class="form-group">
+                    <label for="msgText">Vaša správa</label>
+                    <textarea id="msgText" name="message" rows="4" required placeholder="Text vašej správy..."></textarea>
+                </div>
 
-        <script src="../js/aktivity.js"></script>
-        <script src="../js/aktivity2.js"></script>
+                <div class="modal-actions">
+                    <button type="button" id="cancelContactModal" class="btn-cancel">Cancel</button>
+                    <button type="submit" class="btn-submit">Odoslať správu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modálne okno pre interaktívnu prezentáciu Sunkid / Bluecime AI -->
+    <div class="pres-modal" id="presentationModal" aria-hidden="true">
+        <div class="pres-container">
+            <button class="pres-close" id="closePresModal" aria-label="Zavrieť prezentáciu">&times;</button>
+            <button class="pres-nav pres-prev" id="prevSlide" aria-label="Predchádzajúci slajd">&#10094;</button>
+
+            <div class="pres-stage">
+                <!-- Kontajner pre dynamický obsah (obrázok alebo mriežka videí) -->
+                <div class="pres-content" id="presContent"></div>
+
+                <!-- Spodná lišta s počítadlom a názvom -->
+                <div class="pres-footer">
+                    <span id="presCaption">Sunkid / Bluecime AI – Bezpečnosť lanových dráh</span>
+                    <span class="pres-counter" id="presCounter">1 / 33</span>
+                </div>
+            </div>
+
+            <button class="pres-nav pres-next" id="nextSlide" aria-label="Ďalší slajd">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- Modálne okno pre interaktívnu prezentáciu Sunkid Mountain Coaster 2.0 -->
+    <div class="pres-modal" id="mcPresentationModal" aria-hidden="true">
+        <div class="pres-container">
+            <button class="pres-close" id="closeMcPresModal" aria-label="Zavrieť prezentáciu">&times;</button>
+            <button class="pres-nav pres-prev" id="prevMcSlide" aria-label="Predchádzajúci slajd">&#10094;</button>
+
+            <div class="pres-stage">
+                <!-- Kontajner pre dynamický obsah (obrázok alebo video) -->
+                <div class="pres-content" id="mcPresContent"></div>
+
+                <!-- Spodná lišta s počítadlom a názvom -->
+                <div class="pres-footer">
+                    <span id="mcPresCaption">Sunkid Mountain Coaster 2.0 – Celoročná horská bobová dráha</span>
+                    <div id="mcPresVideo" style="margin-top: 8px;"></div>
+                    <span class="pres-counter" id="mcPresCounter">1 / 58</span>
+                </div>
+            </div>
+
+            <button class="pres-nav pres-next" id="nextMcSlide" aria-label="Ďalší slajd">&#10095;</button>
+        </div>
+    </div>
+
+    <script src="/js/aktivity.js"></script>
+    <script src="/js/aktivity2.js"></script>
+    <script>
+        fetch("data/noska_status.json?t=" + Date.now())
+            .then(r => r.json())
+            .then(data => {
+                const el = document.getElementById("noskaStatusText");
+                if (!el) return;
+                if (data.changed) {
+                    el.innerHTML = `<strong>Bola zistená zmena!</strong> (${data.last_changed}) — skontrolujte nové termíny.`;
+                } else {
+                    el.textContent = `Zatiaľ bez zmeny. Posledná kontrola: ${data.checked_at}`;
+                }
+            })
+            .catch(() => {
+                const el = document.getElementById("noskaStatusText");
+                if (el) el.textContent = "Stav monitoringu sa pripravuje.";
+            });
+    </script>
 </body>
 
 </html>
